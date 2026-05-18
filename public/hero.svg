@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ecuadorian cuisine hero artwork</title>
+  <desc id="desc">Warm illustrated plate with food motifs and coffee cup</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8d7c5"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="50%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fcd5b5"/>
+    </radialGradient>
+    <linearGradient id="sauce" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" ry="40" fill="url(#bg)"/>
+  <circle cx="500" cy="300" r="180" fill="url(#plate)" stroke="#f59e0b" stroke-width="14"/>
+  <ellipse cx="500" cy="300" rx="110" ry="110" fill="#fff8f0"/>
+  <path d="M420 240 c-30 20 -50 60 -45 85 c5 25 40 52 70 45 c30 -7 55 -45 55 -70 c0 -25 -40 -55 -80 -60" fill="url(#sauce)" opacity="0.95"/>
+  <circle cx="540" cy="255" r="18" fill="#fcd34d"/>
+  <circle cx="470" cy="290" r="14" fill="#fcd34d"/>
+  <path d="M460 360 q20 10 35 0 q18 -12 30 3" stroke="#dc2626" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M250 160 c45 -55 130 -45 185 15" stroke="#9a3412" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <path d="M240 170 c0 15 10 40 30 40" stroke="#c2410c" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M515 130 c30 -10 70 5 90 35" stroke="#7c2d12" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M520 140 l35 5 l12 15" stroke="#7c2d12" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <rect x="110" y="420" width="120" height="140" rx="24" ry="24" fill="#fff1e0" stroke="#fb923c" stroke-width="12"/>
+  <circle cx="170" cy="460" r="26" fill="#f97316"/>
+  <rect x="155" y="440" width="30" height="60" rx="12" ry="12" fill="#ffffff" opacity="0.6"/>
+  <text x="60" y="560" font-family="Inter, sans-serif" font-size="42" fill="#9a3412" font-weight="700">Sabor</text>
+</svg>
